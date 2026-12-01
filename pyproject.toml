@@ -35,21 +35,14 @@ dynamic = ["version"]
 
 [project.optional-dependencies]
 tests = [
-<<<<<<<
-  "pytest",
-  "pytest-doctestplus",
-  "pytest-cov",
-  "pytest-xdist",
-  "pytest-arraydiff",
-  "parfive",
-  "reproject",
-  "sunkit-magex[analytic]",
-=======
   "pytest>=8.3.0",
-  "pytest-doctestplus>=1.7.1",
+  "pytest-arraydiff>=0.5",
   "pytest-cov>=5.0.0",
+  "pytest-doctestplus>=1.7.1",
   "pytest-xdist>=3.6.1",
->>>>>>>
+  "parfive>=2.1.0",
+  "reproject>=0.14",
+  "sunkit-magex[analytic]",
 ]
 docs = [
   "sphinx",
@@ -64,10 +57,10 @@ docs = [
   "sunkit-magex[all]",
 ]
 performance = [
-  "numba",
+  "numba>=0.61.0",
 ]
 analytic = [
-  "sympy",
+  "sympy>=1.13",
 ]
 all = ["sunkit-magex[performance,analytic]"]
 dev = ["sunkit-magex[all,tests,docs]"]
